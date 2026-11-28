@@ -1,4 +1,5 @@
 # An explicit pair bound for the attractive Hubbard model with bond SSH coupling
+Research record: [An explicit pair bound for the attractive Hubbard model with bond SSH coupling](https://supermatics.io/research/attractive-hubbard-ssh-pair-bound).
 
 Davis Rens  
 SuperMatics Inc.  
