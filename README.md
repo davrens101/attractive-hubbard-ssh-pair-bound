@@ -1,3 +1,7 @@
+Maintained by Davis Rens (author). Originally published as SuperMatics-Inc/attractive-hubbard-ssh-pair-bound; archived copy with full history. Licence unchanged.
+
+Zenodo: <https://doi.org/10.5281/zenodo.24406987>
+
 # An explicit pair bound for the attractive Hubbard model with bond SSH coupling
 Research record: [An explicit pair bound for the attractive Hubbard model with bond SSH coupling](https://supermatics.io/research/attractive-hubbard-ssh-pair-bound).
 
