@@ -1,10 +1,11 @@
-Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
-
-Files edited after release (README.md, CITATION.cff and the CI workflow) are excluded from manifest checks.
-
-Zenodo: <https://doi.org/10.5281/zenodo.24406987>
-
 # An explicit pair bound for the attractive Hubbard model with bond SSH coupling
+
+Inspect the finite checks behind an explicit pair-correlation bound for the attractive Hubbard model with bond phonons.
+
+**Preprint, sole author: Davis Rens.**
+
+Quick check (see dependencies below): `(cd replay && python -B replay.py)`.
+
 Research record: [An explicit pair bound for the attractive Hubbard model with bond SSH coupling](https://doi.org/10.5281/zenodo.24406987).
 
 Davis Rens  
@@ -50,3 +51,7 @@ The GitHub Actions workflow checks the source manifest and the replay pins, runs
 The manuscript text in `paper/` is distributed under CC-BY-4.0 through the paper record. The replay code and repository documentation use Apache-2.0. The Zenodo supplement is software licensed under Apache-2.0.
 
 AI agents generated the proofs, code, and manuscript drafts under D. Rens' direction. Separate AI agents performed independent reviews.
+
+AI agents drafted code, proofs and manuscripts under my review; disclosed in each paper.
+
+Files edited after release (README.md, CITATION.cff and the CI workflow) are excluded from manifest checks.
