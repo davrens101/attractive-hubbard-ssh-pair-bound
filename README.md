@@ -1,6 +1,6 @@
 Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
 
-README.md was edited after release and is excluded from this check.
+README.md and CITATION.cff were edited after release and are excluded from this check.
 
 Zenodo: <https://doi.org/10.5281/zenodo.24406987>
 
@@ -34,7 +34,7 @@ With Python 3.12+, install the pinned replay dependencies and run both modes:
 python -m pip install numpy==2.5.5 scipy==1.18.1 mpmath==1.4.1 python-flint==0.9.0
 (cd replay && python -B replay.py)
 (cd replay && python -B replay.py --all-mutants)
-grep -vE ' [*]?(\./)?README\.md MANIFEST.sha256 | sha256sum -c -
+grep -vE ' [*]?(\./)?(README\.md|CITATION\.cff)$' MANIFEST.sha256 | sha256sum -c -
 ```
 
 The first command checks the exact rational and outward-rounded interval statements and the finite numerical sanity scans. The second verifies rejection of all 16 guarded mutants. The manuscript can be rebuilt from `paper/` with Tectonic 0.17.0:
