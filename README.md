@@ -1,17 +1,19 @@
-Maintained by Davis Rens (author). Originally published as SuperMatics-Inc/attractive-hubbard-ssh-pair-bound; archived copy with full history. Licence unchanged.
+Maintained by Davis Rens (author). Archived copy with full history. Licence unchanged.
+
+Files edited after release (README.md, CITATION.cff and the CI workflow) are excluded from manifest checks.
 
 Zenodo: <https://doi.org/10.5281/zenodo.24406987>
 
 # An explicit pair bound for the attractive Hubbard model with bond SSH coupling
-Research record: [An explicit pair bound for the attractive Hubbard model with bond SSH coupling](https://supermatics.io/research/attractive-hubbard-ssh-pair-bound).
+Research record: [An explicit pair bound for the attractive Hubbard model with bond SSH coupling](https://doi.org/10.5281/zenodo.24406987).
 
 Davis Rens  
-SuperMatics Inc.  
+SuperMatics (acquired 2026)  
 [ORCID 0000-0001-5839-5197](https://orcid.org/0000-0001-5839-5197)  
 Version 1.0.0
 
 Paper DOI: [10.5281/zenodo.24406987](https://doi.org/10.5281/zenodo.24406987). Supplement DOI: [10.5281/zenodo.24406989](https://doi.org/10.5281/zenodo.24406989).  
-Source repository: https://github.com/SuperMatics-Inc/attractive-hubbard-ssh-pair-bound
+Source repository: https://github.com/davrens101/attractive-hubbard-ssh-pair-bound
 
 ## Scope and evidence
 
@@ -32,7 +34,7 @@ With Python 3.12+, install the pinned replay dependencies and run both modes:
 python -m pip install numpy==2.5.5 scipy==1.18.1 mpmath==1.4.1 python-flint==0.9.0
 (cd replay && python -B replay.py)
 (cd replay && python -B replay.py --all-mutants)
-sha256sum -c MANIFEST.sha256
+grep -vE ' [*]?(\./)?(README\.md|CITATION\.cff|\.github/workflows/ci\.yml)$' MANIFEST.sha256 | sha256sum -c -
 ```
 
 The first command checks the exact rational and outward-rounded interval statements and the finite numerical sanity scans. The second verifies rejection of all 16 guarded mutants. The manuscript can be rebuilt from `paper/` with Tectonic 0.17.0:
